@@ -1,0 +1,5 @@
+PRODUCT_BUNDLE_IDENTIFIER = io.pintxostudio.GolfDemo.england
+INFOPLIST_KEY_CFBundleDisplayName = England Demo
+BRAND_NAME = England
+BRAND_COLOUR = C8102E
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon-England

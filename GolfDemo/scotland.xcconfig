@@ -1,0 +1,5 @@
+PRODUCT_BUNDLE_IDENTIFIER = io.pintxostudio.GolfDemo.scotland
+INFOPLIST_KEY_CFBundleDisplayName = Scotland Demo
+BRAND_NAME = Scotland
+BRAND_COLOUR = 005EB8
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon-Scotland
