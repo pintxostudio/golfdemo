@@ -29,6 +29,11 @@
 			path = GolfDemo;
 			sourceTree = "<group>";
 		};
+		07FEBEBE30E5360B00FE6E27 /* .github */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = .github;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -45,6 +50,7 @@
 		07FEBE9B30E51B3400FE6E27 = {
 			isa = PBXGroup;
 			children = (
+				07FEBEBE30E5360B00FE6E27 /* .github */,
 				07FEBEA630E51B3400FE6E27 /* GolfDemo */,
 				07FEBEA530E51B3400FE6E27 /* Products */,
 			);
@@ -75,6 +81,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				07FEBEA630E51B3400FE6E27 /* GolfDemo */,
+				07FEBEBE30E5360B00FE6E27 /* .github */,
 			);
 			name = GolfDemo;
 			packageProductDependencies = (

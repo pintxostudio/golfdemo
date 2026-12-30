@@ -1,0 +1,24 @@
+name: iOS build
+
+on: [push]
+
+jobs:
+  build:
+    name: ${{ matrix.brand }} on ${{ matrix.runner }}
+    runs-on: ${{ matrix.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        brand: [England, Scotland]
+        runner: [macos-26, xcode-27]
+    steps:
+      - uses: actions/checkout@v5
+      - name: Show Xcode version
+        run: xcodebuild -version
+      - name: Build
+        run: |
+          xcodebuild build \
+            -project GolfDemo.xcodeproj \
+            -scheme "${{ matrix.brand }}" \
+            -destination "generic/platform=iOS Simulator" \
+            CODE_SIGNING_ALLOWED=NO
